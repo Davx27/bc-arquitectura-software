@@ -15,6 +15,10 @@ Repositorio académico con entregables semanales de Arquitectura de Software: mo
 - Visual Studio Code
 - Git y GitHub
 
+# Asignacion de Dominio 
+
+| 6 | DAVID ALEJANDRO MENDIETA APONTE | 74 | App de valuación de inmuebles | Inmobiliaria y Construcción |
+
 ## Contenido trabajado
 
 ## Objetivos por semana
